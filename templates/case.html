@@ -13,9 +13,17 @@
         <dt>Team</dt><dd>{{ hub.case.team }}</dd>
         <dt>Tools</dt><dd>{{ hub.stack | join(', ') }}</dd>
       </dl>
+      <ul class="case-scale" aria-label="At a glance">
+        {% for item in hub.case.scale %}
+        <li><strong>{{ item.value }}</strong><span>{{ item.label }}</span></li>
+        {% endfor %}
+      </ul>
     </aside>
     <article class="prose" aria-label="Project story">
       {% for section in hub.case.story %}
+      {% if loop.first or section.part != loop.previtem.part %}
+      <p class="eyebrow part-label">{{ section.part }}</p>
+      {% endif %}
       <h2>{{ section.title }}</h2>
       {% for paragraph in section.paragraphs %}
       <p>{{ paragraph }}</p>
