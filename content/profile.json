@@ -3,7 +3,7 @@
     "name": "Mohamed Zaitoun",
     "handle": "Zaitounish",
     "headline": "Product engineering for merchant operations",
-    "intro": "At Concentrix, I manage a rotating portfolio of 400+ DoorDash merchant accounts. I also lead engineering for Merchant Success Hub, the internal platform that three lines of business use to work more than 50,000 merchant stores.",
+    "intro": "At Concentrix, I manage a rotating portfolio of 400+ DoorDash merchant accounts. I also lead engineering for Merchant Success Hub, the internal platform that multiple lines of business use to work more than 100,000 merchant stores.",
     "about": [
       "People call me Zaitounish, a play on my surname and the word for olive. Before I managed merchant accounts, I sold online ordering and loyalty software to restaurant operators. Those conversations still shape the tools I build.",
       "At Concentrix, I manage merchant accounts for DoorDash and lead engineering for Merchant Success Hub. Earlier, I built language model applications at Augmentoria and studied data analysis through Udacity."
@@ -178,10 +178,10 @@
       "name": "Merchant Success Hub",
       "category": "Merchant operations",
       "year": "2026",
-      "resumeDescription": "Lead engineering for an internal platform that three lines of business use to work 50,000+ DoorDash merchant stores. Designed effective-dated store ownership per line of business, PostgreSQL row-level security across eight roles, and signed Gmail draft and Google Sheets integrations, backed by thousands of automated tests.",
-      "summary": "The Hub replaced the spreadsheets, exports and separate email tools reps used to run their portfolios. Reps work their stores in a familiar grid, log calls, draft outreach and track sales against target. Team leads can see where to step in before month-end.",
+      "resumeDescription": "Lead engineering for an internal platform that multiple lines of business use to work 100,000+ DoorDash merchant stores. Designed effective-dated store ownership per line of business, PostgreSQL row-level security for every role, and signed Gmail draft and Google Sheets integrations, backed by thousands of automated tests.",
+      "summary": "The Hub replaced the spreadsheets, exports and separate email tools reps used to run their portfolios. Reps work their stores in a familiar grid, log calls, draft outreach and track sales against target. I lead its engineering, from the data model and database security to the integrations reps rely on every shift.",
       "details": [
-        "Built one platform for three lines of business, with store ownership, access and sales credit tracked separately for each.",
+        "Built one platform for multiple lines of business, with store ownership, access and sales credit tracked separately for each.",
         "Enforced access in PostgreSQL with row-level security, and connected outreach and reporting to Gmail and Google Sheets with signed receipts."
       ],
       "stack": [
@@ -196,15 +196,15 @@
       ],
       "links": [],
       "case": {
-        "intro": "Merchant Success Hub is the internal platform where three lines of business work more than 50,000 DoorDash merchant stores. I lead its engineering, from the data model and security to the tools reps use every shift.",
+        "intro": "Merchant Success Hub is the internal platform where multiple lines of business work more than 100,000 DoorDash merchant stores. I lead its engineering, from the data model and security to the tools reps use every shift.",
         "team": "Concentrix, supporting DoorDash",
         "role": "Technical lead",
-        "contribution": "The three lines of business have different goals: growing sales with existing merchants, helping new restaurants get started and bringing inactive stores back. The same store can be worked by more than one team at once, so the Hub tracks ownership, access and sales credit separately for each.",
+        "contribution": "Each line of business has its own goals, such as growing sales with existing merchants, helping new restaurants get started or bringing inactive stores back. The same store can be worked by more than one team at once, so the Hub tracks ownership, access and sales credit separately for each.",
         "spotlight": {
-          "title": "Where should a sales lead step in?",
+          "title": "Who earned Tuesday’s sale?",
           "paragraphs": [
-            "Halfway through the month, two reps can be equally far from target for different reasons. One has spotted promotion opportunities but hasn’t contacted those merchants yet. The other has sales claims awaiting review.",
-            "One rep needs help choosing merchants to approach. The other needs a decision on work already submitted."
+            "A rep closes a sale with a store on Tuesday and moves to another team on Friday. By the time the week is reviewed, the store belongs to someone else.",
+            "The Hub keeps a dated record of who owned each store for each line of business, so Tuesday’s sale still counts for the team that earned it, not for whoever owns the store today."
           ]
         },
         "story": [
@@ -220,7 +220,7 @@
             "part": "The business",
             "title": "One store, more than one owner",
             "paragraphs": [
-              "Each line of business measures success differently. One grows sales with existing merchants. One helps new restaurants close gaps such as missing menu photos. One brings inactive stores back to taking orders. A restaurant group can have many locations, and the same store can be worked by two teams at the same time.",
+              "Each line of business measures success differently. Some grow sales with existing merchants. Others help new restaurants close gaps such as missing menu photos, or bring inactive stores back to taking orders. A restaurant group can have many locations, and the same store can be worked by two teams at the same time.",
               "Each team keeps its own portfolio, notes and results for a store without overwriting another team’s work. When a portfolio changes hands, the history stays with the store, so the new rep starts with the full record of past calls."
             ]
           },
@@ -244,7 +244,7 @@
             "part": "The engineering",
             "title": "Security enforced by the database",
             "paragraphs": [
-              "Access is enforced in PostgreSQL with row-level security, not only in the interface. People sign in with Microsoft Entra ID. Azure Functions validates each token, then runs the request as a restricted database role that carries the user’s identity and role. Each query returns only the rows that person may see, across eight roles from rep to platform admin.",
+              "Access is enforced in PostgreSQL with row-level security, not only in the interface. People sign in with Microsoft Entra ID. Azure Functions validates each token, then runs the request as a restricted database role that carries the user’s identity and role. Each query returns only the rows that person may see, for every role from rep to platform admin.",
               "That identity is set once per transaction, so it stays isolated when database connections are pooled. When a security policy turned out to be costly on large portfolios, I reordered and indexed the policy rather than adding a cache that could show data the policy denies. In a synthetic benchmark with 57,000 stores, that query went from 17.3 seconds to 1.15 seconds."
             ]
           },
@@ -267,16 +267,16 @@
         ],
         "scale": [
           {
-            "value": "3",
-            "label": "lines of business on one platform"
+            "value": "100,000+",
+            "label": "merchant stores across multiple lines of business"
           },
           {
-            "value": "50,000+",
-            "label": "merchant stores"
+            "value": "150+",
+            "label": "reps working their portfolios"
           },
           {
-            "value": "100+",
-            "label": "reps working their portfolios, across eight roles"
+            "value": "15×",
+            "label": "faster access check on a 57,000-store benchmark, from 17.3 to 1.15 seconds"
           },
           {
             "value": "0",
@@ -284,6 +284,35 @@
           }
         ]
       }
+    },
+    {
+      "id": "masareef",
+      "name": "Masareef",
+      "category": "Personal finance",
+      "year": "2026",
+      "summary": "A bilingual Arabic and English expense ledger for Egypt. It turns voice notes into separate purchases for review, reads bank SMS alerts with formats each user defines, and tracks payday budgets, savings and gam’eyas.",
+      "details": [
+        "An installable web app with email sign-in, encrypted provider keys, push reminders, drafts saved when the connection drops and right-to-left layouts for Arabic."
+      ],
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "NextAuth",
+        "Tailwind CSS"
+      ],
+      "links": [
+        {
+          "label": "Live app",
+          "url": "https://masareef-zaitounish.vercel.app"
+        },
+        {
+          "label": "Code on GitHub",
+          "url": "https://github.com/zaitounish/Masareef"
+        }
+      ]
     },
     {
       "id": "msm-markup-tracker",
@@ -503,7 +532,7 @@
   ],
   "resume": {
     "headline": "Product engineering, merchant operations and applied AI",
-    "summary": "I build software for merchant operations, drawing on hands-on experience in B2B sales and data analysis. I lead engineering for a merchant platform used by three lines of business, and earlier built language model applications for business teams.",
+    "summary": "I build software for merchant operations, drawing on hands-on experience in B2B sales and data analysis. I lead engineering for a merchant platform used by multiple lines of business, and earlier built language model applications for business teams.",
     "featuredProject": "merchant-success-hub",
     "selectedProjects": [
       "ab-test-analysis",
