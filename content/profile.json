@@ -286,6 +286,31 @@
       }
     },
     {
+      "id": "masareef",
+      "name": "Masareef",
+      "category": "Personal finance",
+      "year": "2026",
+      "summary": "A bilingual Arabic and English expense ledger for Egypt. It turns voice notes into separate purchases for review, reads bank SMS alerts with formats each user defines, and tracks payday budgets, savings and gam’eyas.",
+      "details": [
+        "An installable web app with email sign-in, encrypted provider keys, push reminders, drafts saved when the connection drops and right-to-left layouts for Arabic."
+      ],
+      "stack": [
+        "Next.js",
+        "React",
+        "TypeScript",
+        "Prisma",
+        "PostgreSQL",
+        "NextAuth",
+        "Tailwind CSS"
+      ],
+      "links": [
+        {
+          "label": "Code on GitHub",
+          "url": "https://github.com/zaitounish/Masareef"
+        }
+      ]
+    },
+    {
       "id": "msm-markup-tracker",
       "name": "MSM Markup Tracker",
       "category": "Merchant operations",
